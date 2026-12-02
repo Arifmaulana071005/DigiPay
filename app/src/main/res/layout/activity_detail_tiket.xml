@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F2F6FC">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#1976D2">
+
+        <TextView
+            android:id="@+id/btnKembaliDetailTiket"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textSize="32sp"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detail Tiket"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Isi halaman -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DETAIL TAMBAH STOK"
+                android:textColor="#1976D2"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:padding="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nominal Tiket"
+                android:textColor="#777777"
+                android:textSize="13sp"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:id="@+id/tvNominalDetailTiket"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rp 10.000"
+                android:textColor="#222222"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:layout_marginTop="5dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EEEEEE"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tanggal Transaksi"
+                android:textColor="#777777"
+                android:textSize="13sp"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:id="@+id/tvTanggalDetailTiket"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textColor="#222222"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Status Tiket"
+                android:textColor="#777777"
+                android:textSize="13sp"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:id="@+id/tvStatusDetailTiket"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Berhasil"
+                android:textColor="#39B34A"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EEEEEE"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Keterangan"
+                android:textColor="#777777"
+                android:textSize="13sp"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:id="@+id/tvKeteranganDetailTiket"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tiket tambah stok berhasil diproses."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warna dasar -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Tema Terang -->
+    <color name="warna_background">#F5F7FA</color>
+    <color name="warna_kartu">#FFFFFFFF</color>
+    <color name="warna_teks">#172B4D</color>
+    <color name="warna_teks_sekunder">#64748B</color>
+    <color name="warna_pembatas">#E2E8F0</color>
+
+    <!-- Warna utama DigiPay -->
+    <color name="warna_primary">#1565C0</color>
+    <color name="warna_primary_gelap">#0D47A1</color>
+
+    <!-- Warna khusus Rekap Penjualan -->
+    <color name="rekap_background">#F4F6FA</color>
+    <color name="rekap_card">#FFFFFF</color>
+    <color name="rekap_text">#172B4D</color>
+    <color name="rekap_secondary">#667085</color>
+    <color name="rekap_primary">#174A91</color>
+
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema Gelap -->
+    <color name="warna_background">#101820</color>
+    <color name="warna_kartu">#1B2835</color>
+    <color name="warna_teks">#F1F5F9</color>
+    <color name="warna_teks_sekunder">#B0BEC5</color>
+    <color name="warna_pembatas">#334155</color>
+
+    <!-- Warna utama DigiPay -->
+    <color name="warna_primary">#42A5F5</color>
+    <color name="warna_primary_gelap">#1565C0</color>
+
+    <color name="rekap_background">#101820</color>
+    <color name="rekap_card">#1B2835</color>
+    <color name="rekap_text">#F1F5F9</color>
+    <color name="rekap_secondary">#B0BEC5</color>
+    <color name="rekap_primary">#42A5F5</color>
+
+</resources>

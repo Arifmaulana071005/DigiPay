@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warna_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/warna_primary"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:id="@+id/btnBackPrivacy"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Kembali"
+                android:tint="#FFFFFF"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Privacy Policy"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- ISI KEBIJAKAN PRIVASI -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="KEBIJAKAN PRIVASI DIGIPAY"
+                android:textColor="@color/warna_primary"
+                android:textSize="21sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Terakhir diperbarui: 20 November 2026"
+                android:textColor="@color/warna_teks_sekunder"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Selamat datang di DigiPay. Kami menghargai privasi dan keamanan informasi setiap pengguna. Kebijakan privasi ini menjelaskan bagaimana DigiPay mengelola informasi pengguna selama menggunakan aplikasi."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 1 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="1. Informasi yang Dikumpulkan"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="DigiPay dapat mengumpulkan informasi yang diberikan pengguna ketika melakukan pendaftaran dan menggunakan aplikasi, seperti nama, alamat email, nomor WhatsApp, serta informasi akun yang diperlukan untuk menjalankan layanan."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 2 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="2. Penggunaan Informasi"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Informasi pengguna digunakan untuk mengelola akun, membantu proses autentikasi, memberikan layanan aplikasi, serta meningkatkan kualitas dan keamanan DigiPay."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 3 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="3. Keamanan Informasi"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="DigiPay berupaya menjaga keamanan informasi pengguna melalui langkah-langkah perlindungan yang sesuai. Pengguna juga bertanggung jawab menjaga kerahasiaan email dan kata sandi akun masing-masing."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 4 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="4. Layanan Pihak Ketiga"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="DigiPay menggunakan Firebase Authentication untuk membantu proses pendaftaran, login, dan autentikasi akun pengguna. Penggunaan layanan tersebut mengikuti kebijakan privasi penyedia layanan terkait."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 5 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="5. Perlindungan Data Transaksi"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Informasi yang berkaitan dengan aktivitas transaksi harus dikelola secara bertanggung jawab. Pengguna disarankan untuk selalu memeriksa detail transaksi sebelum melakukan konfirmasi."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 6 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="6. Perubahan Kebijakan Privasi"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="DigiPay dapat memperbarui kebijakan privasi ini apabila terdapat perubahan pada layanan, fitur, atau ketentuan yang berlaku. Pengguna disarankan membaca halaman ini secara berkala."
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <!-- BAGIAN 7 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="7. Kontak Kami"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Apabila memiliki pertanyaan mengenai kebijakan privasi DigiPay, pengguna dapat menghubungi Customer Service melalui WhatsApp:"
+                android:textColor="@color/warna_teks"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="WhatsApp CS: 083898695753"
+                android:textColor="@color/warna_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="25dp"
+                android:background="@color/warna_pembatas"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="© 2026 DigiPay. All Rights Reserved."
+                android:textColor="@color/warna_teks_sekunder"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

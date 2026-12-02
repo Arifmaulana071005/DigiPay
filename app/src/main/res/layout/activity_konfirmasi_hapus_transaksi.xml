@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA"
+    android:padding="20dp">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/btnKembaliKonfirmasiHapus"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textSize="32sp"
+            android:textColor="#1565C0" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Konfirmasi Hapus"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D" />
+
+    </LinearLayout>
+
+    <!-- KARTU KONFIRMASI -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:padding="24dp"
+        android:elevation="3dp">
+
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:gravity="center"
+            android:text="!"
+            android:textSize="44sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F"
+            android:background="#FFEBEE" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:text="Hapus Transaksi?"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Apakah Anda yakin ingin menghapus transaksi ini dari History Transaksi?"
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:lineSpacingExtra="4dp" />
+
+        <!-- INFORMASI PRODUK -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:background="#F1F5F9"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Produk"
+                android:textSize="12sp"
+                android:textColor="#64748B" />
+
+            <TextView
+                android:id="@+id/tvKonfirmasiNamaProduk"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="-"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#172B4D" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Nomor Tujuan"
+                android:textSize="12sp"
+                android:textColor="#64748B" />
+
+            <TextView
+                android:id="@+id/tvKonfirmasiNomorTujuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="-"
+                android:textSize="15sp"
+                android:textColor="#172B4D" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Harga Transaksi"
+                android:textSize="12sp"
+                android:textColor="#64748B" />
+
+            <TextView
+                android:id="@+id/tvKonfirmasiHarga"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Rp0"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#172B4D" />
+
+        </LinearLayout>
+
+        <!-- TOMBOL BATAL -->
+        <Button
+            android:id="@+id/btnBatalHapusTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="28dp"
+            android:text="BATAL"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:backgroundTint="#E3F2FD" />
+
+        <!-- TOMBOL HAPUS -->
+        <Button
+            android:id="@+id/btnKonfirmasiHapusTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="YA, HAPUS TRANSAKSI"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F" />
+
+    </LinearLayout>
+
+</LinearLayout>

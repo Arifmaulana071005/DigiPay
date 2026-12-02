@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/warna_background">
+
+    <!-- TOOLBAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@color/rekap_primary"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btnKembaliHistoryPiutang"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Kembali"
+            android:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="20dp"
+            android:text="History Piutang"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@color/warna_background">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- JUDUL REKAP -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:background="@color/warna_kartu"
+                android:text="Rekap Piutang"
+                android:textColor="@color/warna_teks"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- RINGKASAN -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical">
+
+                <!-- STOK -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="10dp"
+                    android:background="@color/warna_kartu">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Stok"
+                        android:textColor="@color/warna_teks_sekunder"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvStokHistoryPiutang"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rp 0,-"
+                        android:textColor="@color/warna_teks"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- PIUTANG TRANSAKSI -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="10dp"
+                    android:background="@color/warna_background">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Piutang Transaksi"
+                        android:textColor="@color/warna_teks_sekunder"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvPiutangTransaksi"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rp 0,-"
+                        android:textColor="#E57373"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- TOTAL PIUTANG -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="10dp"
+                    android:background="@color/warna_kartu">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Total Piutang"
+                        android:textColor="@color/warna_teks"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvTotalHistoryPiutang"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rp 0,-"
+                        android:textColor="#E57373"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- GARIS PEMISAH -->
+            <View
+                android:layout_width="100dp"
+                android:layout_height="1dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="14dp"
+                android:background="@color/warna_pembatas" />
+
+            <!-- PENCARIAN -->
+            <EditText
+                android:id="@+id/edtCariHistoryPiutang"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_messenger"
+                android:hint="Cari nama produk atau keterangan..."
+                android:paddingHorizontal="12dp"
+                android:singleLine="true"
+                android:textColor="@color/warna_teks"
+                android:textColorHint="@color/warna_teks_sekunder"
+                android:textSize="13sp" />
+
+            <!-- DAFTAR PIUTANG -->
+            <LinearLayout
+                android:id="@+id/llDaftarHistoryPiutang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- TAMPILAN KOSONG -->
+            <TextView
+                android:id="@+id/tvHistoryPiutangKosong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="24dp"
+                android:text="Belum ada transaksi piutang"
+                android:textColor="@color/warna_teks_sekunder"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

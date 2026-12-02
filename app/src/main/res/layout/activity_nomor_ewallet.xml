@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#1565C0"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/btnKembaliNomorEwallet"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:text="Konfirmasi E-Wallet"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- INFORMASI PRODUK -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:layout_margin="12dp"
+        android:background="#EAF3FC">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detail Pembelian"
+            android:textColor="#1565C0"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingBottom="14dp" />
+
+        <TextView
+            android:id="@+id/tvEwalletNomorEwallet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="E-Wallet: DANA"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:paddingBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvProdukNomorEwallet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Produk: Topup DANA"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:paddingBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvHargaNomorEwallet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Harga: Rp10.000"
+            android:textColor="#1565C0"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- INPUT NOMOR TUJUAN -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:paddingBottom="8dp"
+        android:text="Masukkan Nomor Tujuan"
+        android:textColor="#222222"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edtNomorTujuanEwallet"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/bg_input_tambah_stok"
+        android:hint="Contoh: 081234567890"
+        android:inputType="phone"
+        android:maxLength="13"
+        android:paddingHorizontal="14dp"
+        android:textColor="#222222"
+        android:textColorHint="#888888"
+        android:textSize="15sp" />
+
+    <!-- TOMBOL LANJUT -->
+    <Button
+        android:id="@+id/btnLanjutNomorEwallet"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_margin="16dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#2EAD62"
+        android:text="LANJUTKAN"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+</LinearLayout>

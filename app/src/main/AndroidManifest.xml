@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- IZIN APLIKASI -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:name=".DigiPayApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:supportsRtl="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.DigiPay">
+
+        <!-- HALAMAN UTAMA -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".DaftarActivity" android:exported="false" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
+        <activity android:name=".PrivacyPolicyActivity" android:exported="false" />
+        <activity android:name=".InfoAkunActivity" android:exported="false" />
+        <activity android:name=".MessengerActivity" android:exported="false" />
+        <activity android:name=".HistoryActivity" android:exported="false" />
+        <activity android:name=".MutasiActivity" android:exported="false" />
+        <activity android:name=".TambahStokActivity" android:exported="false" />
+        <activity android:name=".DetailTiketActivity" android:exported="false" />
+
+        <!-- PRODUK -->
+        <activity android:name=".PaketDataActivity" android:exported="false" />
+        <activity android:name=".PulsaActivity" android:exported="false" />
+        <activity android:name=".TelponSmsActivity" android:exported="false" />
+        <activity android:name=".EwalletActivity" android:exported="false" />
+        <activity android:name=".TarikStokActivity" android:exported="false" />
+        <activity android:name=".GameActivity" android:exported="false" />
+        <activity android:name=".TopupGameActivity" android:exported="false" />
+
+        <!-- HALAMAN PAKET DATA -->
+        <activity android:name=".AxisPaketActivity" android:exported="false" />
+        <activity android:name=".NomorPaketDataActivity" android:exported="false" />
+
+        <!-- HALAMAN PULSA -->
+        <activity android:name=".AxisPulsaActivity" android:exported="false" />
+        <activity android:name=".NomorPulsaActivity" android:exported="false" />
+
+        <!-- HALAMAN TELPON DAN SMS -->
+        <activity
+            android:name=".NomorTelponSmsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProdukTelponSmsActivity"
+            android:exported="false" />
+
+        <!-- HALAMAN E-WALLET -->
+        <activity
+            android:name=".NomorEwalletActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProdukEwalletActivity"
+            android:exported="false" />
+
+        <!-- HALAMAN TARIK STOK -->
+        <activity
+            android:name=".NominalTarikStokActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RekeningTarikStokActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KonfirmasiTarikStokActivity"
+            android:exported="false" />
+
+        <!-- HALAMAN PLN -->
+        <activity
+            android:name=".ProdukPlnActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NomorMeteranPlnActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KonfirmasiPlnActivity"
+            android:exported="false" />
+
+        <!-- HALAMAN PDAM -->
+        <activity
+            android:name=".ProdukPdamActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NomorPelangganPdamActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KonfirmasiPdamActivity"
+            android:exported="false" />
+
+        <!-- HALAMAN GAME -->
+        <activity
+            android:name=".ProdukTopupGameActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NomorGameActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KonfirmasiGameActivity"
+            android:exported="false" />
+
+        <!-- HALAMAN TUKAR KOIN -->
+        <activity
+            android:name=".KonfirmasiTukarKoinActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TukarKoinActivity"
+            android:exported="false" />
+
+        <!-- HISTORY TRANSAKSI -->
+        <activity
+            android:name=".DetailTransaksiActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TandaiPiutangActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EditHapusPiutangActivity"
+            android:exported="false" />
+
+        <!-- CETAK STRUK -->
+        <activity
+            android:name=".CetakStrukActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KonfirmasiHapusTransaksiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DetailMutasiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".KonfirmasiHapusMutasiActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PengaturanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TampilanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BantuanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TentangActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MenuAgenActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PanduanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HistoryTukarPoinActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HistoryPiutangActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RekapPenjualanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetailPanduanActivity"
+            android:exported="false" />
+
+
+
+    </application>
+
+</manifest>

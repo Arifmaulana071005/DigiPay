@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardHistoryTransaksi"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="14dp"
+    android:layout_marginBottom="10dp"
+    android:elevation="2dp">
+
+    <!-- STATUS DAN TANGGAL -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- BAGIAN KIRI -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvStatusUtama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Transaksi Sukses"
+                    android:textColor="#159447"
+                    android:textSize="12sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvStatusPiutang"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" (Piutang)"
+                    android:textColor="#E53935"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="gone"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvNamaProdukHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nama Produk"
+                android:textColor="#172B4D"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- BAGIAN KANAN -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/tvTanggalHistory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="24/11/2026"
+                android:textColor="#555555"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvWaktuHistory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10:30"
+                android:textColor="#888888"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- GARIS PEMISAH -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E8EDF3"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- PERHITUNGAN STOK -->
+    <TextView
+        android:id="@+id/tvPerhitunganStokHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rp100.000 - Rp10.000 = Rp90.000"
+        android:textColor="#1565C0"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

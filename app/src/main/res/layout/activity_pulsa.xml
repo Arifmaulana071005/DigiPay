@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#1565C0"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/btnKembaliPulsa"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textSize="34sp"
+            android:textColor="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Pulsa DigiPay"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:paddingStart="10dp"/>
+
+        <ImageButton
+            android:id="@+id/btnCariOperator"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_search"
+            android:tint="#FFFFFF"
+            android:contentDescription="Cari operator"/>
+
+    </LinearLayout>
+
+    <!-- KOLOM PENCARIAN -->
+    <EditText
+        android:id="@+id/edtCariOperator"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="0dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:hint="Cari operator..."
+        android:textSize="14sp"
+        android:singleLine="true"
+        android:background="#E3F2FD"
+        android:visibility="gone"/>
+
+    <!-- JUDUL -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="6dp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:text="Silakan Pilih"
+        android:textColor="#172B3A"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="#E3F2FD"/>
+
+    <!-- DAFTAR OPERATOR -->
+    <LinearLayout
+        android:id="@+id/llDaftarOperator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp">
+
+        <!-- AXIS -->
+        <LinearLayout
+            android:id="@+id/rowAxis"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#EAF3FC"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Axis"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa Axis"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoAxis"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo Axis"/>
+        </LinearLayout>
+
+        <!-- BY.U -->
+        <LinearLayout
+            android:id="@+id/rowByu"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="By.U"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa By.U"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoByu"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo By.U"/>
+        </LinearLayout>
+
+        <!-- INDOSAT -->
+        <LinearLayout
+            android:id="@+id/rowIndosat"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#EAF3FC"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Indosat"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa Indosat"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoIndosat"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo Indosat"/>
+        </LinearLayout>
+
+        <!-- SMARTFREN -->
+        <LinearLayout
+            android:id="@+id/rowSmartfren"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Smartfren"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa Smartfren"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoSmartfren"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo Smartfren"/>
+        </LinearLayout>
+
+        <!-- TELKOMSEL -->
+        <LinearLayout
+            android:id="@+id/rowTelkomsel"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#EAF3FC"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Telkomsel"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa Telkomsel"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoTelkomsel"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo Telkomsel"/>
+        </LinearLayout>
+
+        <!-- TRI -->
+        <LinearLayout
+            android:id="@+id/rowTri"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tri"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa Tri"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoTri"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo Tri"/>
+        </LinearLayout>
+
+        <!-- XL -->
+        <LinearLayout
+            android:id="@+id/rowXl"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="#EAF3FC"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="XL"
+                    android:textColor="#222222"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Produk pulsa XL"
+                    android:textColor="#444444"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/logoXl"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="0dp"
+                android:scaleType="fitXY"
+                android:background="@drawable/bg_logo_operator"
+                android:contentDescription="Logo XL"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

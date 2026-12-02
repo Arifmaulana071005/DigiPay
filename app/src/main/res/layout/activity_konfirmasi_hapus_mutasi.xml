@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@drawable/bg_card_mutasi">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠"
+            android:textSize="48sp"
+            android:textColor="#EF6C00"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Hapus Riwayat Mutasi?"
+            android:textColor="#263238"
+            android:textSize="19sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="Apakah kamu yakin ingin menghapus riwayat Tiket Deposit Stok ini?"
+            android:textColor="#607D8B"
+            android:textSize="14sp"/>
+
+        <Button
+            android:id="@+id/btnKonfirmasiHapusMutasi"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="24dp"
+            android:text="Ya, Hapus"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"/>
+
+        <Button
+            android:id="@+id/btnBatalHapusMutasi"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:text="Batal"
+            android:textColor="#1565C0"
+            android:backgroundTint="#E3F2FD"/>
+
+    </LinearLayout>
+
+</LinearLayout>

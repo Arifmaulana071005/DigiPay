@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124193708831",
+    "project_id": "digipay-18091",
+    "storage_bucket": "digipay-18091.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124193708831:android:2dd1756f1029b0f68fee2a",
+        "android_client_info": {
+          "package_name": "com.example.digipay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv8Dqg3DoVtkrVuXSf_tePBkTC-zqSJfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

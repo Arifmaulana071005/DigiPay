@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Folder dan file hasil build
+/build/
+/app/build/
+.kotlin/
+
+# File log kerusakan
+hs_err_pid*.log
+replay_pid*.log
+
+# File konfigurasi lokal
+/local.properties
+.idea/

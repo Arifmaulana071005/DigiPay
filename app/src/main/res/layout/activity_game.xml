@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:background="#1565C0">
+
+        <TextView
+            android:id="@+id/btnKembaliGame"
+            android:layout_width="42dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="36sp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:text="Game DigiPay"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="normal"
+            android:paddingStart="12dp"/>
+
+        <ImageButton
+            android:id="@+id/btnCariGame"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_search"
+            android:tint="#FFFFFF"
+            android:contentDescription="Cari game"/>
+    </LinearLayout>
+
+    <!-- Pencarian -->
+    <EditText
+        android:id="@+id/edtCariGame"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_margin="12dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:hint="Cari produk game..."
+        android:textSize="14sp"
+        android:singleLine="true"
+        android:background="@drawable/bg_input_tambah_stok"
+        android:visibility="gone"/>
+
+    <!-- Judul pilihan -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="20dp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:text="Silakan Pilih"
+        android:textColor="#174A91"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="#EAF3FC"/>
+
+    <!-- Pilihan Topup -->
+    <LinearLayout
+        android:id="@+id/rowTopupGame"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="14dp"
+        android:layout_marginTop="8dp"
+        android:background="#EEEEEE"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOPUP"
+                android:textColor="#222222"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Otomatis masuk ke akun game"
+                android:textColor="#555555"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/logoTopupGame"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:padding="5dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_game_topup"
+            android:contentDescription="Ikon top up game"/>
+
+    </LinearLayout>
+
+</LinearLayout>

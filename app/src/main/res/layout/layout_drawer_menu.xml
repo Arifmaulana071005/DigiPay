@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1565C0">
+
+    <!-- IDENTITAS PERUSAHAAN -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="12dp">
+
+        <ImageView
+            android:layout_width="155dp"
+            android:layout_height="60dp"
+            android:src="@drawable/digipay_logo"
+            android:scaleType="fitStart"
+            android:contentDescription="Logo DigiPay"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="PT. DigiPay"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Jl. Cot Tengku Nie, Reuleut Timur,\nKecamatan Muara Batu, Kabupaten Aceh Utara,\nProvinsi Aceh, Indonesia.\nCS WhatsApp: 083898695753"
+            android:textColor="#555555"
+            android:textSize="12sp"
+            android:lineSpacingExtra="2dp"/>
+
+    </LinearLayout>
+
+    <!-- DAFTAR MENU -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp">
+
+
+            <include layout="@layout/item_drawer_website"/>
+            <include layout="@layout/item_drawer_pengaturan"/>
+            <include layout="@layout/item_drawer_privacy"/>
+            <include layout="@layout/item_drawer_logout"/>
+            <include layout="@layout/item_drawer_exit"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- VERSI APLIKASI -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:text="Versi 1.0"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"/>
+
+</LinearLayout>

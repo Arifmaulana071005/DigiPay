@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F2F6FC">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="#1976D2"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/btnKembaliTambahStok"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="DigiPay - Tambah Stok"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/btnRefreshTambahStok"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="⟳"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Judul -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp"
+                android:background="#E5F3F2"
+                android:text="Tambah Stok"
+                android:textColor="#111111"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+            <!-- Informasi -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginHorizontal="8dp"
+                android:text="Tambah saldo otomatis buka 24 jam kecuali pada jam offline internet banking masing-masing bank. Saldo akan otomatis terinput maksimal 10 menit setelah transfer. Khusus transfer via EDC, saldo diinput manual H+1."
+                android:textColor="#333333"
+                android:textSize="14sp"/>
+
+
+            <!-- Tombol Tiket Tambah Stok -->
+            <Button
+                android:id="@+id/btnTiketTambahStok"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="32dp"
+                android:text="TIKET TAMBAH STOK"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:backgroundTint="#1976D2"/>
+
+            <!-- Formulir Tambah Stok -->
+            <LinearLayout
+                android:id="@+id/layoutFormTambahStok"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="20dp"
+                android:background="#EAF2FC"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:gravity="center_vertical"
+                    android:text="Silakan Isi"
+                    android:textColor="#172B4D"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Nominal"
+                    android:textColor="#333333"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/etNominalTambahStok"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_input_tambah_stok"
+                    android:hint="Masukkan nominal minimal 10000"
+                    android:inputType="number"
+                    android:paddingHorizontal="12dp"
+                    android:textColor="#172B4D"
+                    android:textSize="15sp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp">
+
+                    <Button
+                        android:id="@+id/btnKirimTambahStok"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:text="KIRIM"
+                        android:textColor="#FFFFFF"
+                        android:backgroundTint="#39B34A"/>
+
+                    <Button
+                        android:id="@+id/btnCancelTambahStok"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:text="CANCEL"
+                        android:textColor="#FFFFFF"
+                        android:backgroundTint="#B63838"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Jumlah Riwayat -->
+            <TextView
+                android:id="@+id/tvJumlahRiwayatStok"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="14dp"
+                android:text="Menampilkan 0 dari 0 data"
+                android:textColor="#333333"
+                android:textSize="13sp"/>
+
+
+            <!-- Daftar Riwayat -->
+            <LinearLayout
+                android:id="@+id/llRiwayatTambahStok"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvRiwayatKosong"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="24dp"
+                    android:text="Belum ada riwayat penambahan stok"
+                    android:textColor="#888888"
+                    android:textSize="13sp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

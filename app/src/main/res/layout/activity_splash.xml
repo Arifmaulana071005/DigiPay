@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="230dp"
+        android:layout_height="230dp"
+        android:src="@drawable/digipay_logo"
+        android:scaleType="fitCenter"
+        android:contentDescription="Logo DigiPay" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Solusi Transaksi Digital Anda"
+        android:textSize="15sp"
+        android:textColor="#64748B"
+        android:layout_marginTop="12dp" />
+
+    <ProgressBar
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#0649D8"
+        android:layout_marginTop="55dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Memuat aplikasi..."
+        android:textSize="13sp"
+        android:textColor="#64748B"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

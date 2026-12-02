@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warna_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnKembaliPanduan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹  Kembali"
+            android:textColor="@color/warna_primary"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Panduan Aplikasi"
+            android:textColor="@color/warna_teks"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:text="Pelajari cara menggunakan fitur-fitur yang tersedia di aplikasi DigiPay."
+            android:textColor="@color/warna_teks_sekunder"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/menuPanduanMemulai"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="01   Memulai Aplikasi     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanStok"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="02   Mengelola Stok     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanTransaksi"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="03   Melakukan Transaksi     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanTarik"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="04   Tarik Stok     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanRiwayat"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="05   Riwayat Transaksi     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanPiutang"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="06   Mengelola Piutang     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanMutasi"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="07   Cek Mutasi     ›" />
+
+        <TextView
+            android:id="@+id/menuPanduanPengaturan"
+            style="@style/PanduanMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="08   Pengaturan dan Bantuan     ›" />
+
+    </LinearLayout>
+</ScrollView>

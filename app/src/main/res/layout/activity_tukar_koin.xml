@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F6FC">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#174A91"
+        android:paddingHorizontal="15dp">
+
+        <TextView
+            android:id="@+id/btnKembaliTukar"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:text="‹"
+            android:textSize="32sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tukar Poin"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- INFORMASI POIN -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="#174A91"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="POIN TERSEDIA"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:id="@+id/tvPoinTersedia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🪙 0"
+                    android:textColor="#FFFFFF"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+
+            </LinearLayout>
+
+            <!-- JUDUL PILIHAN -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilih Jumlah Penukaran"
+                android:textColor="#174A91"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- PILIHAN PENUKARAN -->
+            <RadioGroup
+                android:id="@+id/rgPilihanTukar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="100 Poin  =  Rp10.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="100"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="200 Poin  =  Rp20.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="200"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="300 Poin  =  Rp30.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="300"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="400 Poin  =  Rp40.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="400"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="500 Poin  =  Rp50.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="500"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="600 Poin  =  Rp60.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="600"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="700 Poin  =  Rp70.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="700"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="800 Poin  =  Rp80.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="800"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="900 Poin  =  Rp90.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="900"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1.000 Poin = Rp100.000"
+                    android:textColor="#263238"
+                    android:textSize="14sp"
+                    android:padding="10dp"
+                    android:buttonTint="#174A91"
+                    android:tag="1000"/>
+
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Setiap 100 poin dapat ditukar menjadi Rp10.000 saldo stok."
+                android:textColor="#607080"
+                android:textSize="12sp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="15dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- TOMBOL LANJUT -->
+    <Button
+        android:id="@+id/btnLanjutTukar"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_margin="16dp"
+        android:text="LANJUT"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:backgroundTint="#9E9E9E"
+        android:enabled="false"/>
+
+</LinearLayout>

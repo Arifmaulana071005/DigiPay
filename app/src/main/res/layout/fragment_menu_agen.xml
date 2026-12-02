@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warna_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- KARTU MENU AGEN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/warna_kartu"
+            android:elevation="3dp"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Menu Agen"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="true">
+
+                <!-- WA CS -->
+                <LinearLayout
+                    android:id="@+id/menuWhatsappCs"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <TextView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="☎"
+                        android:textSize="25sp"
+                        android:textColor="@color/warna_primary"
+                        android:background="@drawable/bg_menu_agen_icon"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="WA CS"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- INFO AKUN -->
+                <LinearLayout
+                    android:id="@+id/menuInfoAkun"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:padding="11dp"
+                        android:src="@drawable/ic_nav_user"
+                        android:background="@drawable/bg_menu_agen_icon"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="Info akun"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Info Akun"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- PESAN -->
+                <LinearLayout
+                    android:id="@+id/menuPesan"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:padding="11dp"
+                        android:src="@drawable/ic_nav_message"
+                        android:background="@drawable/bg_menu_agen_icon"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="Pesan"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pesan"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- WEBSITE -->
+                <LinearLayout
+                    android:id="@+id/menuWebsite"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:padding="4dp"
+                        android:src="@drawable/ic_website_agen"
+                        android:background="@drawable/bg_menu_agen_icon"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="Website"
+                        android:adjustViewBounds="true"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Website"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- REKAP PENJUALAN -->
+                <LinearLayout
+                    android:id="@+id/menuRekapPenjualan"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <TextView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="📈"
+                        android:textSize="25sp"
+                        android:background="@drawable/bg_menu_agen_icon"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rekap Penjualan"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="11sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+            </GridLayout>
+        </LinearLayout>
+
+        <!-- JARAK ANTAR KARTU -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp"/>
+
+        <!-- KARTU MENU HISTORY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/warna_kartu"
+            android:elevation="3dp"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Menu History"
+                android:textColor="@color/warna_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="true">
+
+                <!-- HISTORY TRANSAKSI -->
+                <LinearLayout
+                    android:id="@+id/menuHistoryTransaksi"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:padding="11dp"
+                        android:src="@drawable/ic_nav_history"
+                        android:background="@drawable/bg_menu_agen_icon"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="History transaksi"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="History Transaksi"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="11sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- HISTORY TAMBAH SALDO -->
+                <LinearLayout
+                    android:id="@+id/menuHistoryTambahSaldo"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:padding="11dp"
+                        android:src="@drawable/ic_history_tambah_saldo"
+                        android:background="@drawable/bg_menu_agen_icon"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="History tambah saldo"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="History Tambah Saldo"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="10sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- HISTORY TUKAR POIN -->
+                <LinearLayout
+                    android:id="@+id/menuHistoryTukarPoin"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <TextView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="💰"
+                        android:textSize="27sp"
+                        android:background="@drawable/bg_menu_agen_icon"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="History Tukar Poin"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="10sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+                <!-- HISTORY PIUTANG -->
+                <LinearLayout
+                    android:id="@+id/menuHistoryPiutang"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <TextView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="🧾"
+                        android:textSize="25sp"
+                        android:background="@drawable/bg_menu_agen_icon"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="History Piutang"
+                        android:textColor="@color/warna_primary"
+                        android:textSize="11sp"
+                        android:gravity="center"
+                        android:layout_marginTop="7dp"/>
+                </LinearLayout>
+
+            </GridLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

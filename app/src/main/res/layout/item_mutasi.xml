@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    android:padding="16dp"
+    android:background="@drawable/bg_card_mutasi"
+    android:elevation="2dp">
+
+    <!-- BARIS ATAS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvMutasiKeterangan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tiket Deposit Stok"
+            android:textColor="#263238"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvMutasiTanggal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24 Nov 2026"
+            android:textColor="#78909C"
+            android:textSize="11sp"/>
+    </LinearLayout>
+
+    <!-- JUMLAH PENAMBAHAN -->
+    <TextView
+        android:id="@+id/tvMutasiJumlah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="+ Rp100.000"
+        android:textColor="#2E7D32"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <!-- PERHITUNGAN STOK -->
+    <TextView
+        android:id="@+id/tvMutasiPerhitungan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Rp50.000 + Rp100.000 = Rp150.000"
+        android:textColor="#607D8B"
+        android:textSize="12sp"/>
+
+</LinearLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warna_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/warna_primary"
+            android:paddingStart="16dp">
+
+            <TextView
+                android:id="@+id/btnKembaliTampilan"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="‹"
+                android:textColor="#FFFFFF"
+                android:textSize="34sp"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Tampilan"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- KETERANGAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="18dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_card_mutasi"
+            android:text="Pilih tema tampilan aplikasi DigiPay sesuai kenyamanan Anda."
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <!-- PILIHAN TEMA -->
+        <RadioGroup
+            android:id="@+id/radioGroupTema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_card_mutasi"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/radioTemaTerang"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:buttonTint="@color/warna_primary"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:text="☀️  Tema Terang"
+                android:textColor="#000000"
+                android:textSize="15sp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E5EAF0"/>
+
+            <RadioButton
+                android:id="@+id/radioTemaGelap"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:buttonTint="@color/warna_primary"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:text="🌙  Tema Gelap"
+                android:textColor="#000000"
+                android:textSize="15sp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E5EAF0"/>
+
+            <RadioButton
+                android:id="@+id/radioTemaPerangkat"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:buttonTint="@color/warna_primary"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:text="📱  Ikuti Tema Perangkat"
+                android:textColor="#000000"
+                android:textSize="15sp"/>
+
+        </RadioGroup>
+
+    </LinearLayout>
+
+</ScrollView>

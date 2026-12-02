@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warna_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/digipay_logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo DigiPay"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selamat Datang!"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/warna_teks"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Masuk ke akun DigiPay kamu"
+            android:textSize="14sp"
+            android:textColor="@color/warna_teks_sekunder"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="28dp"/>
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Alamat email"
+            android:inputType="textEmailAddress"
+            android:padding="14dp"
+            android:textColor="@color/warna_teks"
+            android:textColorHint="@color/warna_teks_sekunder"
+            android:backgroundTint="@color/warna_primary"/>
+
+        <!-- Password dengan ikon mata -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:boxBackgroundMode="none"
+            app:endIconMode="password_toggle"
+            app:hintTextColor="@color/warna_teks_sekunder"
+            app:endIconTint="@color/warna_teks">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Kata sandi"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:textColor="@color/warna_teks"
+                android:textColorHint="@color/warna_teks_sekunder"
+                android:backgroundTint="@color/warna_primary"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/tvLupaPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lupa kata sandi?"
+            android:textColor="@color/warna_primary"
+            android:textSize="13sp"
+            android:gravity="end"
+            android:layout_marginTop="12dp"
+            android:padding="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"/>
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="MASUK"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/warna_primary"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvDaftar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Belum punya akun? Daftar sekarang"
+            android:textColor="@color/warna_primary"
+            android:textSize="14sp"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

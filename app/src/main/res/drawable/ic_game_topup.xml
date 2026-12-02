@@ -1,0 +1,55 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Background lingkaran -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M48,2 A46,46 0,1 0,48 94 A46,46 0,1 0,48 2"/>
+
+    <!-- Koin -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M69,14 A11,11 0,1 0,69 36 A11,11 0,1 0,69 14"/>
+
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M69,17 A8,8 0,1 0,69 33 A8,8 0,1 0,69 17"/>
+
+    <!-- Badan stik game -->
+    <path
+        android:fillColor="#174A91"
+        android:pathData="M22,39 C13,39 9,47 8,57 L6,69 C5,78 13,82 20,76 L31,68 L65,68 L76,76 C83,82 91,78 90,69 L88,57 C87,47 83,39 74,39 Z"/>
+
+    <!-- Tombol arah horizontal -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,53 L34,53 L34,59 L20,59 Z"/>
+
+    <!-- Tombol arah vertikal -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,49 L30,49 L30,63 L24,63 Z"/>
+
+    <!-- Tombol warna -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M67,48 A5,5 0,1 0,67 58 A5,5 0,1 0,67 48"/>
+
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M78,56 A5,5 0,1 0,78 66 A5,5 0,1 0,78 56"/>
+
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M57,59 A5,5 0,1 0,57 69 A5,5 0,1 0,57 59"/>
+
+    <!-- Lingkaran tengah -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,48 A3,3 0,1 0,44 54 A3,3 0,1 0,44 48"/>
+
+</vector>
